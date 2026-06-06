@@ -1,16 +1,13 @@
-## Hi there 👋
+## Olá 
+Me chamo Firmino e sou estudante de Ciência da Computação.
 
-<!--
-**Firminoofc/Firminoofc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Tecnologias
+- Python
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Atualmente estudando
+- Desenvolvimento Web
+- Desenvolvimento Desktop
+  
+## 📫 Contato
+- LinkedIn: https://www.linkedin.com/in/firmino-barbosa-967186409/?skipRedirect=true
+- Email: firminobarbosaofc@gmail.com
